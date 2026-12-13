@@ -34,7 +34,7 @@ class PoolAllocator
         ~PoolAllocator()
         {
             delete[] pool;
-            cout << "Деструктор выполнен\n\n";
+            cout << "Деструктор выполнен, объект уничтожен\n";
         }
 
         void add(int number, unsigned long index)
@@ -125,8 +125,8 @@ int main()
     cout << "Снимаю текущий элемент\n";
     pool2.deallocate();
 
-    //cout << "Пытаюсь получить доступ без выбранного элемента\n";
-    //cout << pool2.allocated();
+    cout << "Пытаюсь получить доступ без выбранного элемента\n";
+    cout << pool2.allocated();
 
     return 0;
 }
